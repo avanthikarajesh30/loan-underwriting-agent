@@ -1,0 +1,20 @@
+# Credit Risk Model Training Configuration
+model:
+  input_dim: 8
+
+training:
+  learning_rate: 0.001
+  batch_size: 256
+  epochs: 50
+  patience: 10  # early stopping patience
+  weight_decay: 0.0001
+
+data:
+  train_path: "data/train.csv"
+  val_path: "data/val.csv"
+  test_path: "data/test.csv"
+
+output:
+  checkpoint_path: "backend/ml/checkpoints/credit_risk_best.pt"
+  metrics_path: "backend/ml/checkpoints/credit_risk_metrics.json"
+  normalization_path: "backend/ml/checkpoints/credit_risk_norm_params.json"

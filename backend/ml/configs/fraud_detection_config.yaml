@@ -1,0 +1,22 @@
+# Fraud Detection Autoencoder Training Configuration
+model:
+  input_dim: 8
+  bottleneck_dim: 4
+
+training:
+  learning_rate: 0.001
+  batch_size: 256
+  epochs: 50
+  patience: 10
+  weight_decay: 0.0001
+
+data:
+  train_path: "data/train.csv"
+  val_path: "data/val.csv"
+  test_path: "data/test.csv"
+
+output:
+  checkpoint_path: "backend/ml/checkpoints/fraud_autoencoder_best.pt"
+  threshold_path: "backend/ml/checkpoints/fraud_threshold.json"
+  metrics_path: "backend/ml/checkpoints/fraud_metrics.json"
+  normalization_path: "backend/ml/checkpoints/fraud_norm_params.json"
